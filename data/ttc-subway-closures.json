@@ -4,14 +4,6 @@
   "Count": 6,
   "Results": [
     {
-      "Id": "beb771ba-160d-48f3-940a-049dd05e124e",
-      "Language": "en",
-      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 2 Warden to Kennedy Full weekend closure Nov 28 and 29",
-      "Url": "/service-advisories/subway-service/Line-2-Warden-to-Kennedy-Full-weekend-closure-Nov-28-and-29",
-      "Name": null,
-      "Html": "<a title=\"Line 2 Warden to Kennedy Full weekend closure Nov 28 and 29\" href=\"/service-advisories/subway-service/Line-2-Warden-to-Kennedy-Full-weekend-closure-Nov-28-and-29\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 2 (Bloor-Danforth)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Warden to Kennedy stations – Full weekend closure – Saturday, November 28 and Sunday, November 29 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">November 28, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">November 29, 2026</span></div>"
-    },
-    {
       "Id": "4c798bc5-2866-42ce-8660-0a01da2e3f35",
       "Language": "en",
       "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Bloor-Yonge to Osgoode Nightly early closures Nov 30 to Dec 3 2026",
@@ -34,6 +26,14 @@
       "Url": "/service-advisories/subway-service/Line-5-Mount-Dennis-to-Kennedy-Early-closure-starting-Dec-5-2026",
       "Name": null,
       "Html": "<a title=\"Line 5 Mount Dennis to Kennedy Early closure starting Dec 5 2026\" href=\"/service-advisories/subway-service/Line-5-Mount-Dennis-to-Kennedy-Early-closure-starting-Dec-5-2026\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 5 (Eglinton)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Mount Dennis to Kennedy stations – Early closure starting at 10 p.m. on Saturday, December 5, 2026 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"sa-start-date-label-wrapper\"></span>December 5, 2026<span>&nbsp;</span></div>"
+    },
+    {
+      "Id": "39b4a5c7-df34-47e8-bfb4-b732ccf9c817",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Bloor-Yonge to Osgoode Nightly early closures Dec 7 to 11 2026",
+      "Url": "/service-advisories/subway-service/Line-1-Bloor-Yonge-to-Osgoode-Nightly-early-closures-Dec-7-to-11-2026",
+      "Name": null,
+      "Html": "<a title=\"Line 1 Bloor-Yonge to Osgoode Nightly early closures Dec 7 to 11 2026\" href=\"/service-advisories/subway-service/Line-1-Bloor-Yonge-to-Osgoode-Nightly-early-closures-Dec-7-to-11-2026\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Bloor-Yonge to Osgoode stations – Nightly early closures starting at 11:59 p.m. – Monday, December 7 to Friday, December 11, 2026 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">December 7, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 11, 2026</span></div>"
     }
   ]
 }
