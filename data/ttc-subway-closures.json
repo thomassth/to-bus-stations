@@ -1,16 +1,8 @@
 {
   "Signature": "",
   "Index": "sitecore_sxa_web_index",
-  "Count": 7,
+  "Count": 6,
   "Results": [
-    {
-      "Id": "4c798bc5-2866-42ce-8660-0a01da2e3f35",
-      "Language": "en",
-      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Bloor-Yonge to Osgoode Nightly early closures Nov 30 to Dec 3 2026",
-      "Url": "/service-advisories/subway-service/Line-1-Bloor-Yonge-to-Osgoode-Nightly-early-closures-Nov-30-to-Dec-3-2026",
-      "Name": null,
-      "Html": "<a title=\"Line 1 Bloor-Yonge to Osgoode Nightly early closures Nov 30 to Dec 3 2026\" href=\"/service-advisories/subway-service/Line-1-Bloor-Yonge-to-Osgoode-Nightly-early-closures-Nov-30-to-Dec-3-2026\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Bloor-Yonge to Osgoode stations – Nightly early closures starting at 11:59 p.m. – Monday, November 30 to Thursday, December 3, 2026 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">November 30, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 3, 2026</span></div>"
-    },
     {
       "Id": "9d67df5c-ec91-4311-a70c-923c7067237d",
       "Language": "en",
