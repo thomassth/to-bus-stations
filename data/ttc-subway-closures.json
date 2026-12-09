@@ -1,7 +1,7 @@
 {
   "Signature": "",
   "Index": "sitecore_sxa_web_index",
-  "Count": 4,
+  "Count": 5,
   "Results": [
     {
       "Id": "39b4a5c7-df34-47e8-bfb4-b732ccf9c817",
@@ -14,10 +14,18 @@
     {
       "Id": "3c948330-4309-4afb-8e17-d06df7aca004",
       "Language": "en",
-      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 2 Warden to Kennedy Full weekend closure Dec 12 and 13",
-      "Url": "/service-advisories/subway-service/Line-2-Warden-to-Kennedy-Full-weekend-closure-Dec-12-and-13",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 2 Warden to Kennedy weekend closure Dec 12 and 13",
+      "Url": "/service-advisories/subway-service/Line-2-Warden-to-Kennedy-weekend-closure-Dec-12-and-13",
       "Name": null,
-      "Html": "<a title=\"Line 2 Warden to Kennedy Full weekend closure Dec 12 and 13\" href=\"/service-advisories/subway-service/Line-2-Warden-to-Kennedy-Full-weekend-closure-Dec-12-and-13\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 2 (Bloor-Danforth)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Warden to Kennedy stations – Full weekend closure – Saturday, December 12 and Sunday, December 13 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">December 12, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 13, 2026</span></div>"
+      "Html": "<a title=\"Line 2 Warden to Kennedy weekend closure Dec 12 and 13\" href=\"/service-advisories/subway-service/Line-2-Warden-to-Kennedy-weekend-closure-Dec-12-and-13\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 2 (Bloor-Danforth)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Warden to Kennedy stations – Weekend closure – Saturday, December 12 until 9 p.m. on Sunday, December 13 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">December 12, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 13, 2026</span></div>"
+    },
+    {
+      "Id": "5b2a8a02-2c99-4ea0-ba25-281a56754649",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Pioneer Village to Sheppard West Planned single-track operation Dec 14 to 17",
+      "Url": "/service-advisories/subway-service/Line-1-Pioneer-Village-to-Sheppard-West-Planned-single-track-operation-Dec-14-to-17",
+      "Name": null,
+      "Html": "<a title=\"Line 1 Pioneer Village to Sheppard West Planned single-track operation Dec 14 to 17\" href=\"/service-advisories/subway-service/Line-1-Pioneer-Village-to-Sheppard-West-Planned-single-track-operation-Dec-14-to-17\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Pioneer Village to Sheppard West stations – Planned single-track operation, nightly starting at 11 p.m. – Monday, December 14 to Thursday, December 17, 2026</span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">December 14, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 17, 2026</span></div>"
     }
   ]
 }
