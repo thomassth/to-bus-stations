@@ -2,11 +2,13 @@ Line,Location,Length of defect (metres),Distance between stations (metres),Track
 Line 1 (Yonge-University) to Vaughan Metropolitan Centre Station,Northbound St Andrew to Osgoode,165,392,42,15,44,Track issue,TBD
 Line 1 (Yonge-University) to Vaughan Metropolitan Centre Station,Northbound St Clair West to Cedarvale,221,"2,617",8,25,53,Track issue,Early January
 Line 1 (Yonge-University) to Vaughan Metropolitan Centre Station,Northbound Cedarvale to Glencairn,163,"1,001",16,25,58,Track issue,Mid-December
-Line 1 (Yonge-University) to Finch Station,Southbound Sheppard West to Wilson,427,"2,047",21,15,63,Track issue,TBD
-Line 1 (Yonge-University) to Finch Station,Southbound St Clair West to Dupont,279,"1,441",19,25,65,Track issue,Mid-December
+Line 1 (Yonge-University) to Vaughan Metropolitan Centre Station,Northbound Yorkdale to Wilson,157,"1,108",14,40,64,Track issue,TBD
+Line 1 (Yonge-University) to Finch Station,Southbound Sheppard West to Wilson,427,"2,047",21,15,63,Track issue,Late January
+Line 1 (Yonge-University) to Finch Station,Southbound Cedarvale to St Clair West,206,"2,629",8,40,60,Track issue,TBD
+Line 1 (Yonge-University) to Finch Station,Southbound St Clair West to Dupont,279,"1,441",19,25,65,Track issue,Late December
 Line 1 (Yonge-University) to Finch Station,Southbound St Andrew to Union,152,598,25,20,40,Track issue,TBD
-Line 1 (Yonge-University) to Finch Station,Northbound Union to King,168,454,37,20,36,Track issue,Mid-December
+Line 1 (Yonge-University) to Finch Station,Northbound Union to King,168,454,37,20,36,Track issue,Late December
 Line 1 (Yonge-University) to Finch Station,Northbound Queen to TMU,152,437,35,15,44,Track issue,Early January
 Line 1 (Yonge-University) to Finch Station,Northbound Davisville to Eglinton,174,895,19,40,48,Track issue,Spring 2027
-Line 1 (Yonge-University) to Finch Station,Northbound York Mills to Sheppard-Yonge,131,"1,956",7,25,49,Track issue,TBD
-Line 2 (Bloor-Danforth) to Kennedy Station,Eastbound Christie to Bathurst,166,575,29,15,56,Track issue,TBD
+Line 1 (Yonge-University) to Finch Station,Northbound York Mills to Sheppard-Yonge,131,"1,956",7,25,49,Track issue,Late December
+Line 2 (Bloor-Danforth) to Kennedy Station,Eastbound Christie to Bathurst,166,575,29,15,56,Track issue,Late December
