@@ -1,16 +1,8 @@
 {
   "Signature": "",
   "Index": "sitecore_sxa_web_index",
-  "Count": 5,
+  "Count": 4,
   "Results": [
-    {
-      "Id": "5b2a8a02-2c99-4ea0-ba25-281a56754649",
-      "Language": "en",
-      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Pioneer Village to Sheppard West Planned single-track operation Dec 14 to 17",
-      "Url": "/service-advisories/subway-service/Line-1-Pioneer-Village-to-Sheppard-West-Planned-single-track-operation-Dec-14-to-17",
-      "Name": null,
-      "Html": "<a title=\"Line 1 Pioneer Village to Sheppard West Planned single-track operation Dec 14 to 17\" href=\"/service-advisories/subway-service/Line-1-Pioneer-Village-to-Sheppard-West-Planned-single-track-operation-Dec-14-to-17\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Pioneer Village to Sheppard West stations – Planned single-track operation, nightly starting at 11 p.m. – Monday, December 14 to Thursday, December 17, 2026</span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">December 14, 2026<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">December 17, 2026</span></div>"
-    },
     {
       "Id": "8249b488-1571-4d99-b809-a39dfa70cca2",
       "Language": "en",
