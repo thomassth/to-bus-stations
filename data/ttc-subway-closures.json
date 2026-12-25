@@ -1,6 +1,31 @@
 {
   "Signature": "",
   "Index": "sitecore_sxa_web_index",
-  "Count": 2,
-  "Results": []
+  "Count": 5,
+  "Results": [
+    {
+      "Id": "b8e189f2-41e4-4ddb-8d9c-6a107a5e651b",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Vaughan Metropolitan Centre to Wilson Full weekend closure Jan 9 and 10 2027",
+      "Url": "/service-advisories/subway-service/Line-1-Vaughan-Metropolitan-Centre-to-Wilson-Full-weekend-closure-Jan-9-and-10-2027",
+      "Name": null,
+      "Html": "<a title=\"Line 1 Vaughan Metropolitan Centre to Wilson Full weekend closure Jan 9 and 10 2027\" href=\"/service-advisories/subway-service/Line-1-Vaughan-Metropolitan-Centre-to-Wilson-Full-weekend-closure-Jan-9-and-10-2027\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Vaughan Metropolitan Centre to Wilson stations – Full weekend closure – Saturday, January 9 and Sunday, January 10, 2027 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">January 9, 2027<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">January 10, 2027</span></div>"
+    },
+    {
+      "Id": "7f60e4db-3033-44ac-ab54-ebb4c925feff",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Lawrence West to St Andrew Nightly early closures Jan 11 to 15 2027",
+      "Url": "/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures-Jan-11-to-15-2027",
+      "Name": null,
+      "Html": "<a title=\"Line 1 Lawrence West to St Andrew Nightly early closures Jan 11 to 15 2027\" href=\"/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures-Jan-11-to-15-2027\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Lawrence West to St Andrew stations – Nightly early closures starting at 11:59 p.m. – Monday, January 11 to Friday, January 15, 2027</span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">January 11, 2027<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">January 15, 2027</span></div>"
+    },
+    {
+      "Id": "05c63623-babb-458b-8379-fd9ad489597b",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 1 Lawrence West to St Andrew Nightly early closures  Jan 18 to 21 2027",
+      "Url": "/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures--Jan-18-to-21-2027",
+      "Name": null,
+      "Html": "<a title=\"Line 1 Lawrence West to St Andrew Nightly early closures  Jan 18 to 21 2027\" href=\"/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures--Jan-18-to-21-2027\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Lawrence West to St Andrew stations – Nightly early closures starting at 11:59 p.m. – Monday, January 18 to Thursday, January 21, 2027</span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">January 18, 2027<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">January 21, 2027</span></div>"
+    }
+  ]
 }
