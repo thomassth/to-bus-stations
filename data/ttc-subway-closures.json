@@ -1,7 +1,7 @@
 {
   "Signature": "",
   "Index": "sitecore_sxa_web_index",
-  "Count": 5,
+  "Count": 6,
   "Results": [
     {
       "Id": "b8e189f2-41e4-4ddb-8d9c-6a107a5e651b",
@@ -26,6 +26,14 @@
       "Url": "/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures--Jan-18-to-21-2027",
       "Name": null,
       "Html": "<a title=\"Line 1 Lawrence West to St Andrew Nightly early closures  Jan 18 to 21 2027\" href=\"/service-advisories/subway-service/Line-1-Lawrence-West-to-St-Andrew-Nightly-early-closures--Jan-18-to-21-2027\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 1 (Yonge-University)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Lawrence West to St Andrew stations – Nightly early closures starting at 11:59 p.m. – Monday, January 18 to Thursday, January 21, 2027</span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">January 18, 2027<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">January 21, 2027</span></div>"
+    },
+    {
+      "Id": "128c93e3-010d-4e89-bf8f-4f6e600255ad",
+      "Language": "en",
+      "Path": "/sitecore/content/TTC/DevProto/Home/service-advisories/subway-service/Line 4 Sheppard-Yonge to Don Mills Full weekend closure Jan 23 and 24 2027",
+      "Url": "/service-advisories/subway-service/Line-4-Sheppard-Yonge-to-Don-Mills-Full-weekend-closure-Jan-23-and-24-2027",
+      "Name": null,
+      "Html": "<a title=\"Line 4 Sheppard-Yonge to Don Mills Full weekend closure Jan 23 and 24 2027\" href=\"/service-advisories/subway-service/Line-4-Sheppard-Yonge-to-Don-Mills-Full-weekend-closure-Jan-23-and-24-2027\" role=\"heading\" aria-level=\"2\"><div class=\"sa-title c-news-results__link u-mb-sm\"><span class=\"field-routename\">Line 4 (Sheppard)</span><span class=\"sa-dash\">&#8211;</span><span class=\"field-satitle\">Sheppard-Yonge to Don Mills stations – Full weekend closure – Saturday, January 23 and Sunday, January 24, 2027 </span></div></a><div class=\"sa-effective-date c-news-results__date\"><span class=\"ed-start-date field-starteffectivedate\">January 23, 2027<span>&nbsp;</span></span><span class=\"effective-date-tolabel\">to </span><span class=\"field-endeffectivedate\">January 24, 2027</span></div>"
     }
   ]
 }
